@@ -1,0 +1,27 @@
+Run started: Sat May  9 00:29:19 UTC 2026
+─────────────────────────────────────────────────────────────────────
+
+                                     | Static Instruction Count                   | Runtime (ms)                                         |     Const |      Bran
+Benchmark                            |   Base |  Intra |  Inter |    SCP |  IPSCP | Baseline | Intra-CP | Inter-CP |      SCP |    IPSCP |   Subst |    Elim
+-------------------------------------+--------+--------+--------+--------+--------+----------+----------+----------+----------+----------+-----------+----------
+benchmarks/benchmark                 |     39 |     29 |     23 |     35 |     35 |      9ms |      7ms |      8ms |      9ms |      9ms |       3 |       2
+benchmarks/bench_gemm                |    156 |    116 |    122 |    125 |    125 |     43ms |     49ms |     44ms |     49ms |     49ms |       5 |       0
+benchmarks/bench_stencil             |    107 |     90 |     65 |     97 |     97 |     19ms |     19ms |     18ms |     20ms |     19ms |       4 |       2
+benchmarks/bench_dp                  |    134 |    100 |    106 |    107 |    107 |     50ms |     49ms |     48ms |     50ms |     49ms |       3 |       1
+spec_cpu_2017/505.mcf_r/mcf_merged   |   4339 |   3098 |   3489 |   3642 |   3623 |      4ms |      4ms |      4ms |      4ms |      4ms |      15 |      49
+spec_cpu_2017/519.lbm_r/lbm_merged   |   5183 |   4853 |   4833 |   4853 |   4853 |      4ms |      4ms |      4ms |      4ms |      4ms |       2 |      32
+spec_cpu_2017/531.deepsjeng_r/deepsjeng_merged |  18930 |  14454 |  15336 |  16358 |  16290 |   4961ms |   4783ms |   5095ms |   5125ms |   5200ms |      33 |     493
+spec_cpu_2017/541.leela_r/leela_merged |  31657 |  23435 |  23698 |  23997 |  23984 |      4ms |      5ms |      4ms |      4ms |      4ms |     162 |     201
+
+Column legend:
+  Static Instruction Count  — number of IR instructions (lower = more optimized)
+    Base     : mem2reg only, no constant propagation
+    Intra    : after intra-procedural CP, cannot see across call sites
+    Inter    : after our interproccp
+  Runtime (ms)              — best of 3 runs, compiled with clang -O0
+  Constants (Subst'd)       : formal parameters + call results replaced with constant values
+  Branches  (Elim'd)        : conditional branches folded after constant substitution
+
+─────────────────────────────────────────────────────────────────────
+Run finished: Sat May  9 00:32:23 UTC 2026
+Console output saved to: results.txt

@@ -1,0 +1,148 @@
+spec_cpu_2017/541.leela_r/src/GameState.cpp:265:14: warning: 'auto_ptr<UCTSearch>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  265 |         std::auto_ptr<UCTSearch> search(new UCTSearch(*this));
+      |              ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<UCTSearch>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+1 warning generated.
+spec_cpu_2017/541.leela_r/src/GTP.cpp:250:22: warning: 'auto_ptr<UCTSearch>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  250 |                 std::auto_ptr<UCTSearch> search(new UCTSearch(game));
+      |                      ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<UCTSearch>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/GTP.cpp:290:18: warning: 'auto_ptr<UCTSearch>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  290 |             std::auto_ptr<UCTSearch> search(new UCTSearch(game));
+      |                  ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<UCTSearch>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/GTP.cpp:399:18: warning: 'auto_ptr<UCTSearch>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  399 |             std::auto_ptr<UCTSearch> search(new UCTSearch(game));
+      |                  ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<UCTSearch>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/GTP.cpp:412:14: warning: 'auto_ptr<UCTSearch>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  412 |         std::auto_ptr<UCTSearch> search(new UCTSearch(game));
+      |              ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<UCTSearch>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/GTP.cpp:491:14: warning: 'auto_ptr<SGFTree>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  491 |         std::auto_ptr<SGFTree> sgftree(new SGFTree);
+      |              ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<SGFTree>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+5 warnings generated.
+spec_cpu_2017/541.leela_r/src/Leela.cpp:46:10: warning: 'auto_ptr<Random>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+   46 |     std::auto_ptr<Random> rng(new Random(5489UL));          
+      |          ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<Random>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/Leela.cpp:51:10: warning: 'auto_ptr<GameState>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+   51 |     std::auto_ptr<GameState> maingame(new GameState);                
+      |          ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<GameState>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/Leela.cpp:57:18: warning: 'auto_ptr<SGFTree>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+   57 |             std::auto_ptr<SGFTree> sgftree(new SGFTree);
+      |                  ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<SGFTree>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/Leela.cpp:64:22: warning: 'auto_ptr<UCTSearch>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+   64 |                 std::auto_ptr<UCTSearch> search(new UCTSearch(*maingame));
+      |                      ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<UCTSearch>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+4 warnings generated.
+spec_cpu_2017/541.leela_r/src/SGFParser.cpp:161:18: warning: 'auto_ptr<SGFTree>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  161 |             std::auto_ptr<SGFTree> newnode(new SGFTree);
+      |                  ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<SGFTree>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+spec_cpu_2017/541.leela_r/src/SGFParser.cpp:178:18: warning: 'auto_ptr<SGFTree>' is deprecated: use 'std::unique_ptr' instead [-Wdeprecated-declarations]
+  178 |             std::auto_ptr<SGFTree> newnode(new SGFTree);
+      |                  ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/c++/11/backward/auto_ptr.h:287:7: note: 'auto_ptr<SGFTree>' has been explicitly marked deprecated here
+  287 |     } _GLIBCXX11_DEPRECATED_SUGGEST("std::unique_ptr");
+      |       ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:102:45: note: expanded from macro '_GLIBCXX11_DEPRECATED_SUGGEST'
+  102 | # define _GLIBCXX11_DEPRECATED_SUGGEST(ALT) _GLIBCXX_DEPRECATED_SUGGEST(ALT)
+      |                                             ^
+/usr/lib/gcc/x86_64-linux-gnu/11/../../../../include/x86_64-linux-gnu/c++/11/bits/c++config.h:94:19: note: expanded from macro '_GLIBCXX_DEPRECATED_SUGGEST'
+   94 |   __attribute__ ((__deprecated__ ("use '" ALT "' instead")))
+      |                   ^
+2 warnings generated.

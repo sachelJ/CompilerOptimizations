@@ -1,0 +1,2 @@
+LLVM ERROR: Instruction Combining on marc_arcs did not reach a fixpoint after 1 iterations. Use 'instcombine<no-verify-fixpoint>' or function attribute 'instcombine-no-verify-fixpoint' to suppress this error.
+LLVM ERROR: Instruction Combining on read_min did not reach a fixpoint after 1 iterations. Use 'instcombine<no-verify-fixpoint>' or function attribute 'instcombine-no-verify-fixpoint' to suppress this error.
